@@ -21,14 +21,21 @@ A Thingy52 will be used in this project to get air quality. The Thingy52 has a C
 
 ## Key Performance Indicators
 1. Air quality output:
-Getting air quality from the thingy 52.
+* Average air quality readings per minute.
+* Number of instances where air quality exceeds specified thresholds.
+* Time taken to retrieve air quality data from Thingy52.
 2. BLT communication between devices:
-Getting the Bluetooth communication between thingy52 and the argon board.
+* Latency of Bluetooth communication between the devices.
+* Number of communication errors or failures.
 3. I2C communication between devices:
-Getting the I2C communication between the argon board and the Adafruit Board.
+* Average transfer speed of data over I2C.
+* Occurrence of communication errors or failures.
 4. Rotor mechanic:
+* Response time of the Adafruit board to control commands.
+* Accuracy of the rotor movement (e.g., alignment with desired position).
 Getting the Adafruit board to move the rotor.
 5. Dashboard recording:
-Getting the data from the thingy52 to a dashboard, which can also be used to control the whole system.
+* Number of control actions performed successfully via the dashboard.
+* Data synchronization rate between Thingy52 and the dashboard.
 
 ## Algorithms Schemes Used
