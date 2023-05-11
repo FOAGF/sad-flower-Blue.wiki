@@ -10,7 +10,7 @@ The project will be an indoor air-quality mechanical plant avator. The flower wi
 ![CSSE4011_flowcart drawio (1)](https://github.com/FOAGF/sad-flower-Blue/assets/51187410/2141104c-408d-47a7-9a86-4846f685c202)
 
 ## Sensor Integration
-Thingy52 will be used in this project to get air quality. The air quality data will be collected in the control system from thingy52.
+A Thingy52 will be used in this project to get air quality. The Thingy52 has a CCS811 sensor that is capable of reading the air quality, the sensor can read the current CO2 level as well as TVOC (Total Volatile Organic Compounds). The air quality data will be collected in the control system from thingy52.
 
 ## Key Performance Indicators
 1. Air quality output:
