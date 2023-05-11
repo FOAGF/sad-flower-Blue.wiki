@@ -1,5 +1,12 @@
 ## Project Description
-The project will be an indoor air-quality mechanical plant avator. The flower will be controlled mechanically through rotor. When there is good air quality, the flower will have a healthy colour with petals open. When there is insufficient air quality, the flower will have wilting colour and the petals will be closed.
+This project introduces an indoor air-quality mechanical plant avatar. The avatar features a flower controlled by a rotor mechanism. The flower's appearance changes based on the air quality in the environment.
+
+When the air quality is good, the flower displays a healthy color with open petals. However, when the air quality is poor, the flower wilts and its petals close.
+
+The goal of this project is to provide a straightforward and visual way to assess indoor air quality. By observing the flower's condition, users can easily determine whether the air quality needs attention and improvement.
+
+Through this simple yet effective mechanism, our indoor air-quality mechanical plant avatar offers a practical solution for monitoring and maintaining a healthy indoor environment.
+
 ## Design Diagrams
 ### Block Diagram Design
 
