@@ -24,4 +24,4 @@ Getting the Adafruit board to move the rotor.
 5. Dashboard recording:
 Getting the data from the thingy52 to a dashboard, which can also be used to control the whole system.
 
-##Algorithms Schemes Used
+## Algorithms Schemes Used
