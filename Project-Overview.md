@@ -37,5 +37,3 @@ Getting the Adafruit board to move the rotor.
 5. Dashboard recording:
 * Number of control actions performed successfully via the dashboard.
 * Data synchronization rate between Thingy52 and the dashboard.
-
-## Algorithms Schemes Used
