@@ -8,7 +8,9 @@ Yichen Jin (46280426)
 2. Assisting Ben on building up the idea and coding.
 
 
-![350086359_1531689170653148_9040735886369611426_n](https://github.com/FOAGF/sad-flower-Blue/assets/37653123/c74d5c5f-394f-4fe1-bad9-f89afc2f9981 | width=100px)
+![350086359_1531689170653148_9040735886369611426_n](https://github.com/FOAGF/sad-flower-Blue/assets/37653123/c74d5c5f-394f-4fe1-bad9-f89afc2f9981| width=100px)
+
+<img src="https://github.com/FOAGF/sad-flower-Blue/assets/37653123/c74d5c5f-394f-4fe1-bad9-f89afc2f9981" width="300">
 
 Benjamin Thorpe (45506080)
 
