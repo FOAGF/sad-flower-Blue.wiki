@@ -5,9 +5,13 @@ west build -p auto -b thingy52_nrf52832
 west flash -r jlink
 
 The Air Quality Sensor requires no further configuration, it advertises a custom air quality service:
+
 UUID = c55e4011-c55e-4011-0000-c55e40110001
+
 Characteristics:
+
 CO2 parts per million, UUID = c55e4011-c55e-4011-0000-c55e40110002
+
 TVOC parts per billion, UUID = c55e4011-c55e-4011-0000-c55e40110002
 
 # Flower
