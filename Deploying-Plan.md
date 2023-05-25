@@ -28,7 +28,7 @@ TVOC parts per billion, UUID = c55e4011-c55e-4011-0000-c55e40110002
 Connect each of the boards to a pc via usb cable, then using the Mu Editor simply save the code.py files in the root directory along with any libraries provide in the lib folder
 
 ## Operation
-Simply plug in the power cable to the Adafruit CRICKIT board and it will automatically scan for the air quality sensor and advertise for connection
+Plug in the power cable to the Adafruit CRICKIT board and it will automatically scan for the air quality sensor and advertise for connection
 To change the air quality sensor just change the target value in the Particle Argon code.py file
 
 # Remote GUI
