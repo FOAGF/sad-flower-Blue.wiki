@@ -2,6 +2,7 @@
 To build code and flash the board simply run these two commands:
 
 west build -p auto -b thingy52_nrf52832 
+
 west flash -r jlink
 
 The Air Quality Sensor requires no further configuration, it advertises a custom air quality service:
